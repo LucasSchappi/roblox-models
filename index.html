@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schappi Studios · Roblox models</title>
+<meta name="description" content="Free 3D models for Roblox from Schappi Studios: a fire lookout tower, pine trees and a park ranger.">
+<style>
+  :root { --bg: #14120f; --card: #1f1b16; --line: #3a3127; --text: #efe6d6; --dim: #b4a690; --accent: #d89a4a; --green: #7fa36a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { padding: 56px 24px 28px; text-align: center; background: linear-gradient(180deg, #2a2117 0%, var(--bg) 100%); }
+  header h1 { margin: 0 0 6px; font-size: clamp(28px, 5vw, 44px); letter-spacing: 0.02em; }
+  header p { margin: 0 auto; max-width: 640px; color: var(--dim); }
+  main { max-width: 1060px; margin: 0 auto; padding: 8px 20px 60px; }
+  .model { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 26px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px; margin: 22px 0; }
+  .model.soon { opacity: 0.75; }
+  @media (max-width: 760px) { .model { grid-template-columns: 1fr; } }
+  .shots { display: grid; gap: 10px; }
+  .shots.two { grid-template-columns: 1fr 1fr; }
+  .shots img { width: 100%; border-radius: 9px; display: block; background: #9fb0c4; }
+  h2 { margin: 0 0 4px; font-size: 24px; }
+  .tag { display: inline-block; font-size: 12px; color: var(--green); border: 1px solid #4c5f40; border-radius: 99px; padding: 1px 10px; margin-bottom: 10px; }
+  p { margin: 0 0 12px; }
+  .dl { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+  .dl a { background: var(--accent); color: #1b130a; text-decoration: none; font-weight: 650; padding: 9px 14px; border-radius: 8px; }
+  .dl a.alt { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; margin: 6px 0 10px; }
+  td, th { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--dim); font-weight: 600; }
+  details { background: #191612; border: 1px solid var(--line); border-radius: 9px; padding: 10px 14px; margin-top: 10px; }
+  summary { cursor: pointer; font-weight: 650; }
+  ol, ul { margin: 8px 0; padding-left: 22px; }
+  li { margin: 3px 0; }
+  code { background: #2b241c; padding: 1px 6px; border-radius: 5px; font-size: 0.92em; }
+  footer { text-align: center; color: var(--dim); font-size: 14px; padding: 20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Roblox models</h1>
+  <p>Free 3D models made with Schappi Engine, ready for Roblox Studio. Every texture is baked to fit Roblox's rules: one material per mesh, UVs inside 0–1, and shading baked in so they look good under Roblox lighting.</p>
+</header>
+<main>
+
+<section class="model" id="watchtower">
+  <div class="shots two">
+    <img src="previews/watchtower.jpg" alt="The fire lookout tower, whole">
+    <img src="previews/watchtower-cab.jpg" alt="The lookout cab up close">
+  </div>
+  <div>
+    <span class="tag">Building · 10.7k triangles · 11 parts</span>
+    <h2>Fire lookout tower</h2>
+    <p>A 22 m timber fire lookout. Braced log legs stand on concrete footings, with eleven flights of switchback stairs inside them up to a trapdoor. Up top is a glass cab with propped shutters, a shingle hip roof, a catwalk all round, and furniture inside (cot, fire finder, stove, radio).</p>
+    <div class="dl">
+      <a href="downloads/watchtower.zip" download>Download (.zip)</a>
+      <a class="alt" href="downloads/watchtower/watchtower.fbx" download>.fbx only</a>
+      <a class="alt" href="downloads/watchtower/watchtower.glb" download>.glb only</a>
+    </div>
+    <details>
+      <summary>Importing into Roblox</summary>
+      <ol>
+        <li>In Studio, open <b>File → Import 3D</b> and pick <code>watchtower.fbx</code> (or the .glb). The zip has the textures as PNGs too, in case they need uploading by hand.</li>
+        <li>The model is in <b>metres</b>: set the importer's <b>Scale Unit</b> to match, or scale it until the cab's floor is about 22 m up.</li>
+        <li>Select every part and turn on <b>Anchored</b>.</li>
+        <li>So players can climb the stairs: set <b>CollisionFidelity</b> to <code>PreciseConvexDecomposition</code> on <code>logs</code>, <code>siding</code> and <code>boards_light</code>. Set it on any part you'll walk on.</li>
+        <li>Set the <code>glass</code> part's <b>Transparency</b> to about 0.4.</li>
+      </ol>
+    </details>
+  </div>
+</section>
+
+<section class="model" id="pines">
+  <div class="shots">
+    <img src="previews/pines.jpg" alt="Spruce, lodgepole pine and young fir">
+  </div>
+  <div>
+    <span class="tag">Nature · 3 trees · full + light versions</span>
+    <h2>Pine trees</h2>
+    <p>Three conifers: a dense, blue-green <b>spruce</b> (17 m) branched almost to the ground; a tall, bare-trunked <b>lodgepole pine</b> (22 m) with a narrow crown; and a short, bright <b>young fir</b> (8.5 m). Each comes in a <b>full</b> version for close up and a <b>light</b> one for filling a forest.</p>
+    <table>
+      <tr><th>Tree</th><th>Full</th><th>Light</th></tr>
+      <tr><td>Spruce</td><td>7.7k tris</td><td>1.2k tris</td></tr>
+      <tr><td>Lodgepole</td><td>3.9k tris</td><td>0.6k tris</td></tr>
+      <tr><td>Young fir</td><td>3.0k tris</td><td>0.6k tris</td></tr>
+    </table>
+    <div class="dl">
+      <a href="downloads/pines.zip" download>Download all (.zip)</a>
+    </div>
+    <details>
+      <summary>Importing into Roblox</summary>
+      <ol>
+        <li>Import one tree's <code>.fbx</code> (or .glb) with <b>File → Import 3D</b>. Each tree is a bark part plus three needle parts (inner, mid, outer), shaded darker towards the middle of the crown.</li>
+        <li>On each <code>needles_*</code> part, add a <b>SurfaceAppearance</b> with its needle PNG as the ColorMap, and set <b>AlphaMode</b> to <code>Transparency</code>. Leave the MeshPart's Transparency at 0. That cuts the needles out cleanly.</li>
+        <li>Tick <b>DoubleSided</b> on the needle parts too, so the needle cards show from both sides.</li>
+        <li>Anchor them. For collisions, give the bark a <code>Box</code> or <code>Hull</code> CollisionFidelity and set the needles' <b>CanCollide</b> off.</li>
+        <li>For a big forest, use the light versions further from the player, and set <b>RenderFidelity</b> to <code>Automatic</code>.</li>
+      </ol>
+    </details>
+  </div>
+</section>
+
+<section class="model soon" id="ranger">
+  <div class="shots"><img src="previews/ranger-soon.svg" alt="Park ranger: coming soon"></div>
+  <div>
+    <span class="tag">Character · coming soon</span>
+    <h2>Park ranger</h2>
+    <p>A park ranger player character, made as one watertight body in an A-pose for Roblox's <b>Avatar Setup</b> to rig as R15. The hat comes separately as an accessory. On its way.</p>
+  </div>
+</section>
+
+</main>
+<footer>Made with Schappi Engine · <a href="https://lucasschappi.github.io/" style="color: var(--accent)">Schappi Studios</a></footer>
+</body>
+</html>
