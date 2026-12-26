@@ -75,14 +75,14 @@
     <img src="previews/pines.jpg" alt="Spruce, lodgepole pine and young fir">
   </div>
   <div>
-    <span class="tag">Nature · 3 trees · full + light versions</span>
+    <span class="tag">Nature · 3 trees · two-sided needles</span>
     <h2>Pine trees</h2>
-    <p>Three conifers: a dense, blue-green <b>spruce</b> (17 m) branched almost to the ground; a tall, bare-trunked <b>lodgepole pine</b> (22 m) with a narrow crown; and a short, bright <b>young fir</b> (8.5 m). Each comes in a <b>full</b> version for close up and a <b>light</b> one for filling a forest.</p>
+    <p>Three conifers, full of needles from every side: a dense, blue-green <b>spruce</b> (17 m) branched almost to the ground; a tall, straight <b>lodgepole pine</b> (20 m) with warm orange bark and a narrow crown; and a short, bright <b>young fir</b> (8.5 m).</p>
     <table>
-      <tr><th>Tree</th><th>Full</th><th>Light</th></tr>
-      <tr><td>Spruce</td><td>7.7k tris</td><td>1.2k tris</td></tr>
-      <tr><td>Lodgepole</td><td>3.9k tris</td><td>0.6k tris</td></tr>
-      <tr><td>Young fir</td><td>3.0k tris</td><td>0.6k tris</td></tr>
+      <tr><th>Tree</th><th>Height</th><th>Triangles</th></tr>
+      <tr><td>Spruce</td><td>17 m</td><td>12.9k</td></tr>
+      <tr><td>Lodgepole</td><td>20 m</td><td>9.7k</td></tr>
+      <tr><td>Young fir</td><td>8.5 m</td><td>4.4k</td></tr>
     </table>
     <div class="dl">
       <a href="downloads/pines.zip" download>Download all (.zip)</a>
@@ -92,9 +92,9 @@
       <ol>
         <li>Import one tree's <code>.fbx</code> (or .glb) with <b>File → Import 3D</b>. Each tree is a bark part plus three needle parts (inner, mid, outer), shaded darker towards the middle of the crown.</li>
         <li>On each <code>needles_*</code> part, add a <b>SurfaceAppearance</b> with its needle PNG as the ColorMap, and set <b>AlphaMode</b> to <code>Transparency</code>. Leave the MeshPart's Transparency at 0. That cuts the needles out cleanly.</li>
-        <li>Tick <b>DoubleSided</b> on the needle parts too, so the needle cards show from both sides.</li>
+        <li>The needle cards already have real back faces, so they're full from every side. No DoubleSided setting needed.</li>
         <li>Anchor them. For collisions, give the bark a <code>Box</code> or <code>Hull</code> CollisionFidelity and set the needles' <b>CanCollide</b> off.</li>
-        <li>For a big forest, use the light versions further from the player, and set <b>RenderFidelity</b> to <code>Automatic</code>.</li>
+        <li>For a big forest, set <b>RenderFidelity</b> to <code>Automatic</code> so Roblox simplifies the far-away ones.</li>
       </ol>
     </details>
   </div>
