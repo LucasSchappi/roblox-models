@@ -100,12 +100,30 @@
   </div>
 </section>
 
-<section class="model soon" id="ranger">
-  <div class="shots"><img src="previews/ranger-soon.svg" alt="Park ranger: coming soon"></div>
+<section class="model" id="ranger">
+  <div class="shots two">
+    <img src="previews/ranger.jpg" alt="The park ranger, in an A-pose">
+    <img src="previews/ranger-face.jpg" alt="The park ranger's face and campaign hat">
+  </div>
   <div>
-    <span class="tag">Character · coming soon</span>
+    <span class="tag">Character · 9.0k triangles + 1.1k hat</span>
     <h2>Park ranger</h2>
-    <p>A park ranger player character, made as one watertight body in an A-pose for Roblox's <b>Avatar Setup</b> to rig as R15. The hat comes separately as an accessory. On its way.</p>
+    <p>A park ranger player character: khaki field shirt, olive work vest, belt with a brass buckle, work trousers and boots, and a campaign hat. His body is one watertight mesh in an A-pose with one baked texture, made for Roblox's <b>Avatar Setup</b> to rig as R15. The hat is separate, as an accessory.</p>
+    <div class="dl">
+      <a href="downloads/ranger.zip" download>Download (.zip)</a>
+      <a class="alt" href="downloads/ranger/ranger_body.fbx" download>Body .fbx</a>
+      <a class="alt" href="downloads/ranger/ranger_hat.fbx" download>Hat .fbx</a>
+    </div>
+    <details>
+      <summary>Making him a playable character</summary>
+      <ol>
+        <li>In Studio, import <code>ranger_body.fbx</code> with <b>File → Import 3D</b>. He's 1.88 m tall and modelled in metres, so set the <b>Scale Unit</b> to match.</li>
+        <li>Open <b>Avatar Setup</b> on the imported body, set its type to <b>Body</b>, and pick the <b>Development Avatar</b> preset. It rigs, skins and splits him into R15's 15 parts.</li>
+        <li>He faces <b>-Z</b>, Roblox's front. If he comes in backwards, flip the importer's World Forward.</li>
+        <li>Import <code>ranger_hat.fbx</code> and attach it to his head as a rigid accessory (it's already placed where it sits).</li>
+        <li>Name the finished model <code>StarterCharacter</code> and put it in <b>StarterPlayer</b> to play as him.</li>
+      </ol>
+    </details>
   </div>
 </section>
 
