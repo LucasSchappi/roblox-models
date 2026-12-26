@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Schappi Studios · Roblox models</title>
-<meta name="description" content="Free 3D models for Roblox from Schappi Studios: a fire lookout tower, pine trees, a park ranger and a forest creature.">
+<meta name="description" content="Free 3D models for Roblox from Schappi Studios: a fire lookout tower, pine trees, a park ranger, a forest creature, a flare gun and a sawed-off shotgun.">
 <style>
   :root { --bg: #14120f; --card: #1f1b16; --line: #3a3127; --text: #efe6d6; --dim: #b4a690; --accent: #d89a4a; --green: #7fa36a; }
   * { box-sizing: border-box; }
@@ -142,9 +142,9 @@
     <img src="previews/creature-head.jpg" alt="The creature's wolf snout, goat horns and amber eyes">
   </div>
   <div>
-    <span class="tag">Monster · 9.5k triangles · 2.8 m tall</span>
+    <span class="tag">Monster · 9.5k triangles · 1.9 m tall</span>
     <h2>The creature</h2>
-    <p>Something in the woods: a tall, gaunt humanoid with a wolf's snout and fangs, and a lot of goat. It has ridged horns sweeping back, floppy goat ears, a long chin beard, goat pupils in amber eyes, shaggy haunches and a flicked-up tail, and goat legs that walk on cloven hooves. Its fingers are long and clawed, and its fur is matted and dark. Like the ranger, it's one watertight mesh in an A-pose with one baked texture.</p>
+    <p>Something in the woods: a short, wiry goat-man, 1.9 m to the tips of its ridged horns. It has a goat's long face and narrow muzzle with a pair of fangs, floppy ears, a chin beard, and goat pupils in amber eyes. Its fingers are long and clawed, its haunches shaggy, its tail flicked up, and it walks on goat legs with cloven hooves. Like the ranger, it's one watertight mesh in an A-pose with one baked texture.</p>
     <div class="dl">
       <a href="downloads/creature.zip" download>Download (.zip)</a>
       <a class="alt" href="downloads/creature/creature.fbx" download>.fbx only</a>
@@ -155,6 +155,57 @@
         <li>Import <code>creature.fbx</code> with <b>File → Import 3D</b>. It's in metres, so set the <b>Scale Unit</b> to match. It faces <b>-Z</b>.</li>
         <li>Run <b>Avatar Setup</b> on it (type <b>Body</b>, <b>Development Avatar</b> preset) to rig it as R15. Then it can walk with Roblox's animations, or with your own creepier ones.</li>
         <li>For an AI monster, keep it as a Model with a Humanoid and drive it from a server script with <code>Humanoid:MoveTo()</code>.</li>
+      </ol>
+    </details>
+  </div>
+</section>
+
+<section class="model" id="flaregun">
+  <div class="shots two">
+    <img src="previews/flaregun.jpg" alt="The flare gun from the right: SIGNAL 12 GA on the frame">
+    <img src="previews/flaregun-2.jpg" alt="The flare gun from the front left: its wide bore">
+  </div>
+  <div>
+    <span class="tag">Tool · 10.9k triangles · 24 cm</span>
+    <h2>Flare gun</h2>
+    <p>A 12-bore signal pistol in safety orange. The fat barrel breaks open on a steel hinge, with a latch on top, a spur hammer, a trigger in a round guard, a raked grip with black ribbed panels and a lanyard ring. It's marked SIGNAL and 12 GA on one side and DISTRESS ONLY on the other, with no brand. There's a red flare cartridge to go with it.</p>
+    <div class="dl">
+      <a href="downloads/flaregun.zip" download>Download (.zip)</a>
+      <a class="alt" href="downloads/flaregun/flaregun.fbx" download>.fbx only</a>
+    </div>
+    <details>
+      <summary>Setting it up in Roblox</summary>
+      <ol>
+        <li>Import the <code>.fbx</code> with <b>File → Import 3D</b>. It's real size in metres, so set the <b>Scale Unit</b> to match. The barrel points <b>-Z</b>, Roblox's front.</li>
+        <li>Put a <b>Tool</b> in <b>StarterPack</b>, move the imported MeshPart into it and rename it <code>Handle</code>. Turn <b>Anchored</b> off and <b>CanCollide</b> off.</li>
+        <li>Adjust the Tool's <b>Grip</b> (GripPos and GripForward) until the grip sits in the hand.</li>
+        <li>The shell is its own small model, for ammo pickups or reloading animations.</li>
+      </ol>
+    </details>
+  </div>
+</section>
+
+<section class="model" id="shotgun">
+  <div class="shots two">
+    <img src="previews/shotgun.jpg" alt="The sawed-off double-barrel shotgun from the side">
+    <img src="previews/shotgun-2.jpg" alt="The shotgun from the front: its two barrels">
+  </div>
+  <div>
+    <span class="tag">Tool · 4.0k triangles · 53 cm</span>
+    <h2>Sawed-off shotgun</h2>
+    <p>A side-by-side double, cut down: two short blued barrels with a rib and brass bead sight, a walnut forend, a case-hardened action with two outside hammers and a top lever, double triggers, and the stock sawn to a pistol grip with chequered panels and a capped end. A red 12-gauge shell comes with it.</p>
+    <div class="shots two" style="margin:8px 0"><img src="previews/shells.jpg" alt="The two shells: a flare cartridge and a 12-gauge shell"></div>
+    <div class="dl">
+      <a href="downloads/shotgun.zip" download>Download (.zip)</a>
+      <a class="alt" href="downloads/shotgun/shotgun.fbx" download>.fbx only</a>
+    </div>
+    <details>
+      <summary>Setting it up in Roblox</summary>
+      <ol>
+        <li>Import the <code>.fbx</code> with <b>File → Import 3D</b>. It's real size in metres, so set the <b>Scale Unit</b> to match. The barrel points <b>-Z</b>, Roblox's front.</li>
+        <li>Put a <b>Tool</b> in <b>StarterPack</b>, move the imported MeshPart into it and rename it <code>Handle</code>. Turn <b>Anchored</b> off and <b>CanCollide</b> off.</li>
+        <li>Adjust the Tool's <b>Grip</b> (GripPos and GripForward) until the grip sits in the hand.</li>
+        <li>The shell is its own small model, for ammo pickups or reloading animations.</li>
       </ol>
     </details>
   </div>
