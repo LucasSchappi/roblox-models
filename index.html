@@ -49,7 +49,7 @@
     <img src="previews/watchtower-cab.jpg" alt="The lookout cab up close">
   </div>
   <div>
-    <span class="tag">Building · 10.7k triangles · 11 parts</span>
+    <span class="tag">Building · 10.7k triangles · plain or lived-in</span>
     <h2>Fire lookout tower</h2>
     <p>A 22 m timber fire lookout. Braced log legs stand on concrete footings, with eleven flights of switchback stairs inside them up to a trapdoor. Up top is a glass cab with propped shutters, a shingle hip roof, a catwalk all round, and furniture inside (cot, fire finder, stove, radio).</p>
     <div class="dl">
@@ -57,14 +57,23 @@
       <a class="alt" href="downloads/watchtower/watchtower.fbx" download>.fbx only</a>
       <a class="alt" href="downloads/watchtower/watchtower.glb" download>.glb only</a>
     </div>
+    <h3 style="margin:18px 0 6px">Lived-in version</h3>
+    <div class="shots two" style="margin-bottom:8px">
+      <img src="previews/watchtower-lived-1.jpg" alt="The lived-in cab: lamp, desk, papers">
+      <img src="previews/watchtower-lived-2.jpg" alt="The lived-in cab: bed, boarded windows, map">
+    </div>
+    <p>The same tower, but someone's been up there too long. An iron bed and footlocker, a steel desk with a shortwave radio and stool, a braided rug, and papers all over the floor. A caged lamp hangs from the ceiling, and planks are nailed over two runs of windows, with a map of Hollow Pine Ridge pinned over them.</p>
+    <div class="dl">
+      <a href="downloads/watchtower_lived.zip" download>Download lived-in (.zip)</a>
+    </div>
     <details>
       <summary>Importing into Roblox</summary>
       <ol>
-        <li>In Studio, open <b>File → Import 3D</b> and pick <code>watchtower.fbx</code> (or the .glb). The zip has the textures as PNGs too, in case they need uploading by hand.</li>
+        <li>In Studio, open <b>File → Import 3D</b> and pick <code>watchtower.fbx</code> (or <code>watchtower_lived.fbx</code>) (or the .glb). The zip has the textures as PNGs too, in case they need uploading by hand.</li>
         <li>The model is in <b>metres</b>: set the importer's <b>Scale Unit</b> to match, or scale it until the cab's floor is about 22 m up.</li>
         <li>Select every part and turn on <b>Anchored</b>.</li>
         <li>So players can climb the stairs: set <b>CollisionFidelity</b> to <code>PreciseConvexDecomposition</code> on <code>logs</code>, <code>siding</code> and <code>boards_light</code>. Set it on any part you'll walk on.</li>
-        <li>Set the <code>glass</code> part's <b>Transparency</b> to about 0.4.</li>
+        <li>Set the <code>glass</code> part's <b>Transparency</b> to about 0.4. In the lived-in version, add a <b>PointLight</b> under the hanging lamp (warm colour, range about 12) for its glow.</li>
       </ol>
     </details>
   </div>
