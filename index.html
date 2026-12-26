@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Schappi Studios · Roblox models</title>
-<meta name="description" content="Free 3D models for Roblox from Schappi Studios: a fire lookout tower, pine trees and a park ranger.">
+<meta name="description" content="Free 3D models for Roblox from Schappi Studios: a fire lookout tower, pine trees, a park ranger and a forest creature.">
 <style>
   :root { --bg: #14120f; --card: #1f1b16; --line: #3a3127; --text: #efe6d6; --dim: #b4a690; --accent: #d89a4a; --green: #7fa36a; }
   * { box-sizing: border-box; }
@@ -131,6 +131,30 @@
         <li>He faces <b>-Z</b>, Roblox's front. If he comes in backwards, flip the importer's World Forward.</li>
         <li>Import <code>ranger_hat.fbx</code> and attach it to his head as a rigid accessory (it's already placed where it sits).</li>
         <li>Name the finished model <code>StarterCharacter</code> and put it in <b>StarterPlayer</b> to play as him.</li>
+      </ol>
+    </details>
+  </div>
+</section>
+
+<section class="model" id="creature">
+  <div class="shots two">
+    <img src="previews/creature.jpg" alt="The creature: tall, gaunt, goat-legged, clawed">
+    <img src="previews/creature-head.jpg" alt="The creature's wolf snout, goat horns and amber eyes">
+  </div>
+  <div>
+    <span class="tag">Monster · 9.5k triangles · 2.75 m tall</span>
+    <h2>The creature</h2>
+    <p>Something in the woods: a tall, gaunt humanoid with a wolf's snout and fangs, goat horns sweeping back, long clawed fingers, and goat legs that walk on hooves. It has matted dark fur and amber eyes. Like the ranger, it's one watertight mesh in an A-pose with one baked texture.</p>
+    <div class="dl">
+      <a href="downloads/creature.zip" download>Download (.zip)</a>
+      <a class="alt" href="downloads/creature/creature.fbx" download>.fbx only</a>
+    </div>
+    <details>
+      <summary>Setting it up in Roblox</summary>
+      <ol>
+        <li>Import <code>creature.fbx</code> with <b>File → Import 3D</b>. It's in metres, so set the <b>Scale Unit</b> to match. It faces <b>-Z</b>.</li>
+        <li>Run <b>Avatar Setup</b> on it (type <b>Body</b>, <b>Development Avatar</b> preset) to rig it as R15. Then it can walk with Roblox's animations, or with your own creepier ones.</li>
+        <li>For an AI monster, keep it as a Model with a Humanoid and drive it from a server script with <code>Humanoid:MoveTo()</code>.</li>
       </ol>
     </details>
   </div>
