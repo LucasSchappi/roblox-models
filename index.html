@@ -49,9 +49,10 @@
     <img src="previews/watchtower-cab.jpg" alt="The lookout cab up close">
   </div>
   <div>
-    <span class="tag">Building · 9.1k triangles · plain or lived-in</span>
+    <span class="tag">Building · 8.3k triangles · plain or lived-in</span>
     <h2>Fire lookout tower</h2>
-    <p>A 22 m timber fire lookout. Braced log legs stand on concrete footings, and open plank stairs wind up round the outside, one flight up each face with a landing at each corner, to the catwalk near the cab door. Up top is a glass cab with propped shutters, a shingle hip roof, a catwalk all round, and furniture inside (cot, fire finder, stove, radio).</p>
+    <p>A 22 m timber fire lookout, sized for Roblox characters. Braced log legs stand on concrete footings, and wide plank stairs (1.75 m, about 6 studs) wind up round the outside to a catwalk 1.8 m wide. A doorway 1.6 × 2.4 m opens into a cab 6.8 m across, with glass all round, propped shutters and a shingle hip roof. Inside are a fire finder in the middle, a bed, a table with a radio, a stove and a shelf of tins.</p>
+    <p style="background:#3a2a12;border-left:4px solid #e0a030;padding:8px 12px;border-radius:4px"><b>Anchor it before you press Play.</b> Roblox imports parts unanchored, so a tall tower falls over the moment physics starts. Select the whole imported model and tick <b>Anchored</b>.</p>
     <div class="dl">
       <a href="downloads/watchtower.zip" download>Download (.zip)</a>
       <a class="alt" href="downloads/watchtower/watchtower.fbx" download>.fbx only</a>
@@ -70,8 +71,8 @@
       <summary>Importing into Roblox</summary>
       <ol>
         <li>In Studio, open <b>File → Import 3D</b> and pick <code>watchtower.fbx</code> (or <code>watchtower_lived.fbx</code>) (or the .glb). The zip has the textures as PNGs too, in case they need uploading by hand.</li>
-        <li>The model is in <b>metres</b>: set the importer's <b>Scale Unit</b> to match, or scale it until the cab's floor is about 22 m up.</li>
-        <li>Select every part and turn on <b>Anchored</b>.</li>
+        <li>The model is in <b>metres</b>: set the importer's <b>Scale Unit</b> to Meter. To check the scale, the doorway should be about 8.5 studs tall and the cab floor about 79 studs up. If a character doesn't fit through the door, the scale is off.</li>
+        <li><b>Select every part and turn on Anchored</b>, or it falls over.</li>
         <li>So players can climb the stairs: set <b>CollisionFidelity</b> to <code>PreciseConvexDecomposition</code> on <code>logs</code>, <code>siding</code> and <code>boards_light</code>. Set it on any part you'll walk on.</li>
         <li>Set the <code>glass</code> part's <b>Transparency</b> to about 0.4. In the lived-in version, add a <b>PointLight</b> under the hanging lamp (warm colour, range about 12) for its glow.</li>
       </ol>
